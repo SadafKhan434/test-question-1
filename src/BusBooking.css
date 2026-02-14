@@ -1,0 +1,57 @@
+.container{
+    max-width: 800px;
+    margin: 20px auto;
+    padding: 20px;
+    font-family:  Arial, sans-serif;
+}
+h1{
+    color: #333;
+}
+.filter-section{
+    margin-bottom: 20px;
+}
+.filter-section select{
+    margin-left: 10px;
+    padding: 5px;
+}
+.booking-form{
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    margin-bottom: 20px;
+}
+.booking-form input{
+    padding: 10px;
+    border: 1px solid blue;
+    border-radius: 4px;
+}
+.booking-form button{
+    padding: 10px;
+    background-color: bisque;
+    color: blueviolet;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+}
+.booking-item{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px;
+    border: 1px seagreen;
+    margin-bottom: 10px;
+    background-color: blanchedalmond;
+}
+.booking-item span{
+    flex: 1;
+}
+.booking-item button{
+    margin-left: 10px;
+    padding: 5px 10px;
+    cursor: pointer;
+}
+.booking-item button:first-of-type{
+    background-color: beige;
+    color: white;
+    border: none;
+}
